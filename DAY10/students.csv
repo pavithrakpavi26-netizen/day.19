@@ -1,0 +1,8 @@
+Student_ID,Name,Math_Score,Science_Score,English_Score,Attendance_Percentage,Study_Hours_per_Week,Parent_Education_Level,Final_Result
+101,  ankita wadakar ,78,85,88,92,12,Graduate,Pass
+102,RAHUL SHARMA,65,,72,80,8,High School,Pass
+103,priya  patil,90,91,,95,15,Postgraduate,Pass
+104,Arjun Mehta,,70,68,60,5,High School,Fail
+105,Sneha  Iyer,55,58,60,,6,Graduate,Fail
+106,rahul sharma,65,,72,80,8,High School,Pass
+107, Karan  Verma ,88,84,79,90,14,Graduate,Pass
